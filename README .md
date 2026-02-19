@@ -9,6 +9,10 @@ A command-line tool to compare multiple Hugging Face text classification models 
 
 And rank them using the  **TOPSIS multi-criteria decision-making method** .
 
+# Check Package Here
+
+https://pypi.org/project/kanishka-hf-topsis/
+
 # 📦 Installation
 
 Install from PyPI:
