@@ -35,7 +35,9 @@ def calculate_topsis(decision_matrix, weights, impacts):
     dist_best = np.sqrt(((X_weighted - ideal_best) ** 2).sum(axis=1))
     dist_worst = np.sqrt(((X_weighted - ideal_worst) ** 2).sum(axis=1))
 
-    score = dist_worst / (dist_best + dist_worst)
+    denominator = dist_best + dist_worst
+    denominator[denominator == 0] = 1e-10  # avoid division by zero
+    score = dist_worst / denominator
     return score
 
 
